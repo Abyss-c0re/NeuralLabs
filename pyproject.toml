@@ -1,0 +1,20 @@
+[project]
+name = "neurallabs"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "neuralcore",
+    "neuralhub",
+]
+
+[tool.uv.sources]
+neuralcore = { git = "https://github.com/Abyss-c0re/NeuralCore.git" }
+neuralhub = { git = "https://github.com/Abyss-c0re/NeuralHub.git" }
+
+[tool.pyright]  
+venvPath = "."     
+venv = ".venv"
+extraPaths = ["../NeuralCore"]
+
